@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grantaudit"
+version = "0.1.0"
+description = "Review third-party OAuth app grants in Google Workspace and Microsoft Entra ID and build a revoke list"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+grantaudit = "grantaudit.cli:main"
+
+[tool.setuptools]
+packages = ["grantaudit"]
